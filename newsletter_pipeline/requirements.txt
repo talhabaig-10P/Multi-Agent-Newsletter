@@ -1,0 +1,15 @@
+feedparser==6.0.12
+pydantic==2.13.2
+requests==2.33.1
+python-dateutil==2.9.0.post0
+rich==15.0.0
+httpx==0.28.1
+scikit-learn==1.8.0
+numpy==2.4.4
+apscheduler==3.11.2
+
+# LLM providers (install the one(s) you need):
+anthropic==0.96.0      # for LLM_PROVIDER=anthropic
+openai==2.32.0         # for LLM_PROVIDER=openai
+# Ollama needs no pip package — download from https://ollama.com
+streamlit>=1.30.0

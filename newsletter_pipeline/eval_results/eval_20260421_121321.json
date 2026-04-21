@@ -1,0 +1,271 @@
+{
+  "timestamp": "2026-04-21T12:13:21.834894",
+  "total_profiles": 8,
+  "passing": 3,
+  "failing": 5,
+  "pass_rate": 0.38,
+  "avg_relevance_score": 0.0666,
+  "avg_topic_coverage": 0.21,
+  "total_exclusion_violations": 1,
+  "grade": "D",
+  "fetch_time_s": 2.0,
+  "results": [
+    {
+      "profile_id": "eval_01",
+      "profile_name": "AI Researcher",
+      "input_summary": "Machine learning research papers, LLMs, neural architecture, ArXiv papers. No po...",
+      "articles_returned": 3,
+      "articles_required": 1,
+      "avg_relevance_score": 0.0457,
+      "min_required_score": 0.04,
+      "topic_coverage": 0.25,
+      "exclusion_violations": [],
+      "passes": true,
+      "elapsed_s": 0.01,
+      "top_articles": [
+        {
+          "title": "DeepER-Med: Advancing Deep Evidence-Based Research in Medicine Through",
+          "source": "ArXiv CS.AI",
+          "score": 0.0869
+        },
+        {
+          "title": "Structured Abductive-Deductive-Inductive Reasoning for LLMs via Algebr",
+          "source": "ArXiv CS.AI",
+          "score": 0.0281
+        },
+        {
+          "title": "Show HN: Mediator.ai \u2013 Using Nash bargaining and LLMs to systematize f",
+          "source": "Hacker News Top",
+          "score": 0.0222
+        }
+      ]
+    },
+    {
+      "profile_id": "eval_02",
+      "profile_name": "Open Source Developer",
+      "input_summary": "Open source tools, GitHub projects, Python, Rust, programming languages, develop...",
+      "articles_returned": 1,
+      "articles_required": 1,
+      "avg_relevance_score": 0.0405,
+      "min_required_score": 0.03,
+      "topic_coverage": 0.0,
+      "exclusion_violations": [],
+      "passes": false,
+      "elapsed_s": 0.01,
+      "top_articles": [
+        {
+          "title": "Google Photos adds new touch-up tools for \u2018quick\u2019 fixes",
+          "source": "TechCrunch",
+          "score": 0.0405
+        }
+      ]
+    },
+    {
+      "profile_id": "eval_03",
+      "profile_name": "AI Safety Enthusiast",
+      "input_summary": "AI safety, alignment research, AI regulation, ethics of artificial intelligence....",
+      "articles_returned": 4,
+      "articles_required": 1,
+      "avg_relevance_score": 0.1151,
+      "min_required_score": 0.04,
+      "topic_coverage": 0.2,
+      "exclusion_violations": [],
+      "passes": false,
+      "elapsed_s": 0.01,
+      "top_articles": [
+        {
+          "title": "Pope Leo identifies dangers of artificial intelligence - yahoo.com",
+          "source": "Google News - AI",
+          "score": 0.1841
+        },
+        {
+          "title": "3 Artificial Intelligence (AI) Stocks Warren Buffett Might Buy If He W",
+          "source": "Google News - AI",
+          "score": 0.1637
+        },
+        {
+          "title": "DeepER-Med: Advancing Deep Evidence-Based Research in Medicine Through",
+          "source": "ArXiv CS.AI",
+          "score": 0.0579
+        },
+        {
+          "title": "LLM Reasoning Is Latent, Not the Chain of Thought",
+          "source": "ArXiv CS.AI",
+          "score": 0.0548
+        }
+      ]
+    },
+    {
+      "profile_id": "eval_04",
+      "profile_name": "Startup Founder",
+      "input_summary": "Startup funding rounds, product launches, venture capital, B2B SaaS, tech compan...",
+      "articles_returned": 3,
+      "articles_required": 1,
+      "avg_relevance_score": 0.0959,
+      "min_required_score": 0.03,
+      "topic_coverage": 0.0,
+      "exclusion_violations": [],
+      "passes": false,
+      "elapsed_s": 0.01,
+      "top_articles": [
+        {
+          "title": "Pope Leo identifies dangers of artificial intelligence - yahoo.com",
+          "source": "Google News - AI",
+          "score": 0.1349
+        },
+        {
+          "title": "3 Artificial Intelligence (AI) Stocks Warren Buffett Might Buy If He W",
+          "source": "Google News - AI",
+          "score": 0.1194
+        },
+        {
+          "title": "LLM Reasoning Is Latent, Not the Chain of Thought",
+          "source": "ArXiv CS.AI",
+          "score": 0.0334
+        }
+      ]
+    },
+    {
+      "profile_id": "eval_05",
+      "profile_name": "Cybersecurity Professional",
+      "input_summary": "Cybersecurity vulnerabilities, hacking, privacy, data breaches, security researc...",
+      "articles_returned": 3,
+      "articles_required": 1,
+      "avg_relevance_score": 0.0572,
+      "min_required_score": 0.03,
+      "topic_coverage": 0.67,
+      "exclusion_violations": [],
+      "passes": true,
+      "elapsed_s": 0.01,
+      "top_articles": [
+        {
+          "title": "Now you can break up with big tech at a bar: \u2018cybersecurity disguised ",
+          "source": "The Guardian - Technology",
+          "score": 0.0734
+        },
+        {
+          "title": "DeepER-Med: Advancing Deep Evidence-Based Research in Medicine Through",
+          "source": "ArXiv CS.AI",
+          "score": 0.0698
+        },
+        {
+          "title": "Anthropic MCP Design Vulnerability Enables RCE, Threatening AI Supply ",
+          "source": "Google News - AI",
+          "score": 0.0284
+        }
+      ]
+    },
+    {
+      "profile_id": "eval_06",
+      "profile_name": "Broad Tech Reader",
+      "input_summary": "Technology news, software engineering, programming languages, developer tools, c...",
+      "articles_returned": 7,
+      "articles_required": 1,
+      "avg_relevance_score": 0.0309,
+      "min_required_score": 0.03,
+      "topic_coverage": 0.33,
+      "exclusion_violations": [],
+      "passes": true,
+      "elapsed_s": 0.01,
+      "top_articles": [
+        {
+          "title": "Amazon to invest up to another $25 billion in Anthropic as part of AI ",
+          "source": "Google News - AI",
+          "score": 0.046
+        },
+        {
+          "title": "Google Photos adds new touch-up tools for \u2018quick\u2019 fixes",
+          "source": "TechCrunch",
+          "score": 0.0432
+        },
+        {
+          "title": "Anthropic takes $5B from Amazon and pledges $100B in cloud spending in",
+          "source": "TechCrunch",
+          "score": 0.0402
+        },
+        {
+          "title": "How a fiery attack on Sam Altman\u2019s home unfolded",
+          "source": "The Guardian - Technology",
+          "score": 0.0225
+        },
+        {
+          "title": "Screenmaxxing: why Hollywood is supersizing the big screen experience",
+          "source": "The Guardian - Technology",
+          "score": 0.0225
+        }
+      ]
+    },
+    {
+      "profile_id": "eval_07",
+      "profile_name": "Anti-Hype Filter",
+      "input_summary": "Factual AI news with concrete benchmarks and results. No hype. Exclude crypto, N...",
+      "articles_returned": 4,
+      "articles_required": 1,
+      "avg_relevance_score": 0.0817,
+      "min_required_score": 0.04,
+      "topic_coverage": 0.25,
+      "exclusion_violations": [
+        "'crypto' found in: North Korean hackers blamed for $290M crypto theft"
+      ],
+      "passes": false,
+      "elapsed_s": 0.01,
+      "top_articles": [
+        {
+          "title": "Pope Leo identifies dangers of artificial intelligence - yahoo.com",
+          "source": "Google News - AI",
+          "score": 0.133
+        },
+        {
+          "title": "3 Artificial Intelligence (AI) Stocks Warren Buffett Might Buy If He W",
+          "source": "Google News - AI",
+          "score": 0.1178
+        },
+        {
+          "title": "North Korean hackers blamed for $290M crypto theft",
+          "source": "TechCrunch",
+          "score": 0.043
+        },
+        {
+          "title": "LLM Reasoning Is Latent, Not the Chain of Thought",
+          "source": "ArXiv CS.AI",
+          "score": 0.0329
+        }
+      ]
+    },
+    {
+      "profile_id": "eval_08",
+      "profile_name": "ML Practitioner",
+      "input_summary": "Practical machine learning, model training, deployment, inference, Python ML fra...",
+      "articles_returned": 4,
+      "articles_required": 1,
+      "avg_relevance_score": 0.0656,
+      "min_required_score": 0.03,
+      "topic_coverage": 0.0,
+      "exclusion_violations": [],
+      "passes": false,
+      "elapsed_s": 0.01,
+      "top_articles": [
+        {
+          "title": "Pope Leo identifies dangers of artificial intelligence - yahoo.com",
+          "source": "Google News - AI",
+          "score": 0.1075
+        },
+        {
+          "title": "3 Artificial Intelligence (AI) Stocks Warren Buffett Might Buy If He W",
+          "source": "Google News - AI",
+          "score": 0.0952
+        },
+        {
+          "title": "DeepER-Med: Advancing Deep Evidence-Based Research in Medicine Through",
+          "source": "ArXiv CS.AI",
+          "score": 0.0331
+        },
+        {
+          "title": "LLM Reasoning Is Latent, Not the Chain of Thought",
+          "source": "ArXiv CS.AI",
+          "score": 0.0266
+        }
+      ]
+    }
+  ]
+}

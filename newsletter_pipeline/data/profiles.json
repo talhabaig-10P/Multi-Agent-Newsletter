@@ -1,0 +1,57 @@
+{
+  "profiles": {
+    "e39b6432": {
+      "id": "e39b6432",
+      "name": "Dev_User",
+      "preferences": {
+        "topics": [
+          "artificial intelligence",
+          "agentic ai"
+        ],
+        "keywords": [
+          "AI",
+          "Agentic AI",
+          "LangChain",
+          "Rust",
+          "Sam Altman"
+        ],
+        "exclusions": [
+          "crypto",
+          "politics"
+        ],
+        "tone": "casual",
+        "technical_depth": "medium",
+        "preferred_sources": [],
+        "summary": "news about AI and Agentic AI and its tools"
+      },
+      "topic_weights": {
+        "artificial intelligence": 1.15,
+        "agentic ai": 1.15
+      },
+      "keyword_weights": {
+        "AI": 1.15,
+        "Agentic AI": 1.15,
+        "LangChain": 1.15,
+        "Rust": 1.15,
+        "Sam Altman": 1.15
+      },
+      "feedback_history": [
+        {
+          "newsletter_id": "20260421_130627",
+          "rating": 4,
+          "comment": "More about LLM and its models",
+          "timestamp": "2026-04-21T08:08:37.726611+00:00"
+        }
+      ],
+      "newsletter_count": 2,
+      "created_at": "2026-04-21T07:07:13.882361+00:00",
+      "updated_at": "2026-04-21T08:08:37.730916+00:00",
+      "schedule": {
+        "enabled": true,
+        "time": "07:55",
+        "timezone": "UTC"
+      }
+    }
+  },
+  "version": "1"
+}
